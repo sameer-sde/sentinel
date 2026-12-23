@@ -241,3 +241,16 @@ A full canary deployment cycle, using the admin endpoints above:
 
 No downtime, no dropped requests, and traffic can be scaled up or down at
 any point before the final decision.
+
+## Tests
+
+```bash
+go test ./...
+```
+
+Covers the cache, drift detection, feature hashing and latency histogram. No
+model file or ONNX Runtime install is needed.
+
+## License
+
+[MIT](LICENSE)
